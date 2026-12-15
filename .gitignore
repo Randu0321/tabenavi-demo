@@ -115,3 +115,16 @@ client/public/__tabenavi__/version.json
 # Local SQLite database
 data/*.db
 data/*.db-*
+
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
